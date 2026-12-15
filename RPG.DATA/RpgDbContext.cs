@@ -26,6 +26,7 @@ namespace RPG.DATA
 
             new CharacterRepository().OnModelCreating(modelBuilder);
             new JobRepository().OnModelCreating(modelBuilder);
+            new RaceRepository().OnModelCreating(modelBuilder);
         }
 
     }

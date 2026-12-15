@@ -21,7 +21,7 @@ namespace RPG.DATA
         public int HpActual { get; set; }
         public int Energy { get; set; }
 
-        public Characteristic Characteristics { get; set; } = new();
+        public Characteristic Characteristics { get; set; } = Characteristic.All(10);
     }
 
 

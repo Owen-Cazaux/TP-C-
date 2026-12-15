@@ -5,18 +5,25 @@ namespace RPG.DATA
     // Rpg.Core/Caracteristiques.cs
     public struct Characteristic
     {
-        public int Strength        { get; set; } = 10;
-        public int Dexterity    { get; set; } = 10;
-        public int Constitution { get; set; } = 10;
-        public int Intelligence { get; set; } = 10;
-        public int Wisdom       { get; set; } = 10;
-        public int Charisma     { get; set; } = 10;
-        public Characteristic()
-        {
-        }
+        public int Strength        { get; set; }
+        public int Dexterity    { get; set; }
+        public int Constitution { get; set; }
+        public int Intelligence { get; set; }
+        public int Wisdom { get; set; }
+        public int Charisma { get; set; } 
 
         // Division entière : 7 donne -2, 15 donne +2
         public static int Modifier(int value) => value / 2 - 5;
+
+        public static Characteristic All(int value) => new Characteristic
+        {
+            Strength = value,
+            Dexterity = value,
+            Constitution = value,
+            Intelligence = value,
+            Wisdom = value,
+            Charisma = value
+        };
 
 
         public static void OnModelCreating<E>(ModelBuilder modelBuilder) where E : class, IDbCarac
