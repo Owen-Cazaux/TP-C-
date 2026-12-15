@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Éléments de solution/">
+    <File Path="notes-tp-s02-s03.md" />
+  </Folder>
   <Project Path="RPG.CORE/RPG.CORE.csproj" Id="2036b025-8843-4091-9caa-b7c71e913e5a" />
   <Project Path="RPG.DATA/RPG.DATA.csproj" Id="313f469c-32af-4504-8b16-13bf693d1761" />
   <Project Path="RPG.DESKTOP/RPG.DESKTOP.csproj" />

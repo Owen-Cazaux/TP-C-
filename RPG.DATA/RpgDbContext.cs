@@ -25,7 +25,7 @@ namespace RPG.DATA
             base.OnModelCreating(modelBuilder);
 
             new CharacterRepository().OnModelCreating(modelBuilder);
-
+            new JobRepository().OnModelCreating(modelBuilder);
         }
 
     }

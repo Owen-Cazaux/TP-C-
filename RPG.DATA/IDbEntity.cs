@@ -13,6 +13,6 @@
 
     public interface IDbCarac : IDbEntity
     {
-        Characteristic Caracteristics { get; set; }
+        Characteristic Characteristics { get; set; }
     }
 }

@@ -1,6 +1,4 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
 
 namespace RPG.DATA
 {
@@ -23,7 +21,7 @@ namespace RPG.DATA
         public int HpActual { get; set; }
         public int Energy { get; set; }
 
-        public Characteristic Caracteristics { get; set; } = new();
+        public Characteristic Characteristics { get; set; } = new();
     }
 
 
