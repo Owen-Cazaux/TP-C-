@@ -25,6 +25,24 @@ namespace RPG.DATA
             Charisma = value
         };
 
+        public const int ModifierMin = -5;
+        public const int ModifierMax = 5;
+
+        public static void HasModifierRange<E>(ModelBuilder modelBuilder) where E : class, IDbCarac
+        {
+            var entity = modelBuilder.Entity<E>();
+            var table = entity.Metadata.GetTableName(); // T_RACE, déjà fixé par DbRepository<E>
+            entity.ToTable(t =>
+            {
+                // à compléter pour les cinq autres (une boucle sur un tableau de noms, avec nameof)
+                var names = new[] { nameof(Strength), nameof(Dexterity), nameof(Constitution), nameof(Intelligence), nameof(Wisdom), nameof(Charisma) };
+                foreach (var name in names)
+                {
+                    t.HasCheckConstraint($"CK_{table}_Carac_{name}",
+                                         $"\"Carac_{name}\" BETWEEN {ModifierMin} AND {ModifierMax}");
+                }
+            });
+        }
 
         public static void OnModelCreating<E>(ModelBuilder modelBuilder) where E : class, IDbCarac
         {

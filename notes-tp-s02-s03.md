@@ -8,3 +8,7 @@ le nom de la table sera T_JOB, c'est determiné dans Dbrepostory dans la méthod
 
 Question 3 :
 
+
+
+Question 4 :
+

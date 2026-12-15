@@ -26,8 +26,10 @@ namespace RPG.DATA
         public override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
-            Characteristic.OnModelCreating<RaceEntity>(modelBuilder);
+
             // à compléter
+            Characteristic.OnModelCreating<RaceEntity>(modelBuilder);
+            Characteristic.HasModifierRange<RaceEntity>(modelBuilder);
             var entity = modelBuilder.Entity<RaceEntity>();
             entity.Property(r => r.Name).IsRequired().HasMaxLength(30);
             entity.HasIndex(r => r  .Name).IsUnique();
